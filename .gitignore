@@ -1,0 +1,10 @@
+# weights, caches, predictions, logs: not in git (attached to releases)
+*.keras
+*.weights.h5
+*.npz
+*.npy
+*.log
+*.fits
+input_rms.txt
+__pycache__/
+.DS_Store
