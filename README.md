@@ -1,5 +1,7 @@
 # Sub-threshold source counts from EMU images
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25262685.svg)](https://doi.org/10.5281/zenodo.25262685)
+
 Companion code for *Measuring sub-threshold source counts in EMU maps with
 convolutional neural networks* (Thakore, Todarello, Regis, Scaffidi, Taoso,
 Bahr-Kalus), which measures the differential radio source counts below the
@@ -24,8 +26,10 @@ head that returns a mean and a covariance per map.
 | `lowmem.py` | memory-bounded training steps for cluster GPUs |
 | `make_paper_figures.py` | the paper's figures from the saved predictions |
 
-The trained weights are not in the repository; they are attached to the
-release that accompanies the paper.
+The trained weights are not in the repository; they are attached to
+[release v1.0.0](https://github.com/elisabm99/emu-subthreshold-counts/releases/tag/v1.0.0),
+which is archived with code at DOI
+[10.5281/zenodo.25262685](https://doi.org/10.5281/zenodo.25262685).
 
 ## Data
 
