@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Aggregation network for sub-threshold EMU source counts"
+type: software
+authors:
+  - family-names: Thakore
+    given-names: Bhashin A.
+    affiliation: "Universita degli Studi di Torino; INFN Torino; University of Amsterdam"
+  - family-names: Todarello
+    given-names: Elisa
+    affiliation: "Universita degli Studi di Torino; Leinweber Institute for Theoretical Physics, UC Berkeley; Lawrence Berkeley National Laboratory"
+version: 1.0.0
+date-released: 2026-12-15
+repository-code: "https://github.com/elisabm99/emu-subthreshold-counts"
+license: MIT
+abstract: >-
+  Companion code for "Measuring sub-threshold source counts in EMU maps
+  with convolutional neural networks" (Thakore, Todarello, Regis, Scaffidi,
+  Taoso, Bahr-Kalus): a convolutional aggregation network that measures
+  differential radio source counts below the detection threshold directly
+  from survey images, with a linear-fit baseline and a Gaussian posterior
+  head.
